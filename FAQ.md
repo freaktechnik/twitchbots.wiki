@@ -1,7 +1,9 @@
 > This is is a draft of the FAQ page for twitchbots.info. Some of the features it mentions may not be implemented yet.
 
 ## Why did my submission not instantly appear?
-All submissions are checked by us and will only be added once it is clear, that the account is used as a bot. If that can be verified without checking certain patterns some bots follow the type information is ignored. Some types (like DeepBot) have really easy ways to identify the bot software and thus are checked, too.
+All submissions are checked by us and will only be added once it is clear, that the account is used as a bot. If that can be verified without checking certain patterns some bots follow the type information is ignored. We check the Twitch user profile for any usage hints (is it a streamer, is it empty, does it describe the bot), the username (ending in bot is usually a pretty good indicator), its online status in chat (is it always online or only during streams, if at all) and its mod status. None of these are a definitive indicator if an account should be listed as bot, however they create a pretty good picture and most of the time generate enough information for a decision.
+
+Some types (like DeepBot) have really easy ways to identify the bot software and thus are checked, too.
 
 If a custom type is specified, we verify that custom type and sometimes will leave it out, since we don't have enough information to add it to the database (no website to link to is the most common reason).
 
