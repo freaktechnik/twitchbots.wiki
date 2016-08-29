@@ -1,8 +1,20 @@
 > This is is a draft of the FAQ page for twitchbots.info. Some of the features it mentions may not be implemented yet.
 
 ## Why did my submission not instantly appear?
-## I submitted my channel for nightbot/moobot/revlobot etc. and it hasn't been added
+All submissions are checked by us and will only be added once it is clear, that the account is used as a bot. If that can be verified without checking certain patterns some bots follow the type information is ignored. Some types (like DeepBot) have really easy ways to identify the bot software and thus are checked, too.
+
+If a custom type is specified, we verify that custom type and sometimes will leave it out, since we don't have enough information to add it to the database (no website to link to is the most common reason).
+
+Once that check is passed the bot will be added to the site.
+
+## I submitted my channel for nightbot/twitchalerts etc. and it hasn't been added
+That's because those bots don't allow for custom usernames or if they do would always be in the channel they were purchased for. If you did not provide the channel there is no way for us to verify.
+
 ## I want to correct kikettebot
-You probably don't want to. And if you really think you want to, I suggest contacting me.
+You probably don't want to. And if you really think you want to, I suggest contacting us.
+
 ## Why is FennekFox not a bot?
 I contacte the developers of FennekFox and they confirmed to me, that they in fact directly log in to Twitch chat with that account and there is no actual bot software running on that account.
+
+## Some bot types have way more known users
+For some types the website can get a list of bots that are ran at a given time. Those are then added automatically. The types the website can do this for are ModBot and DeepBot as well as official PajBot instances.
