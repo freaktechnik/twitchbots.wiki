@@ -20,3 +20,6 @@ I contacte the developers of FennekFox and they confirmed to me, that they in fa
 
 ## Some bot types have way more known users
 For some types the website can get a list of bots that are ran at a given time. Those are then added automatically. The types the website can do this for are ModBot and DeepBot as well as official PajBot instances.
+
+## My bot is listed on here but he got banned from whispering
+Very possible. This site is completely independent of any Twitch services, other than all listed bots being Twitch users.
