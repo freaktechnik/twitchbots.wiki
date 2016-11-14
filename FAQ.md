@@ -23,3 +23,6 @@ For some types the website can get a list of bots that are ran at a given time. 
 
 ## My bot is listed on here but he got banned from whispering
 Very possible. This site is completely independent of any Twitch services, other than all listed bots being Twitch users.
+
+## I want to choose a Twitch bot for my channel
+I recommend https://www.reddit.com/r/Twitch/comments/4qcsfq/an_updated_twitch_bot_list/
