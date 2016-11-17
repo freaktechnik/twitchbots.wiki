@@ -9,7 +9,7 @@ Provide more context on Twitch bot types.
  - Moderation -> bool
  - Notifications (tips etc.) -> bool
  - Integration/Crawler (stats, bridges) -> bool
- - Music -> bool
+ - Music (management/playback) -> bool
  - Freetext description, as not everything can be explained by booleans
  - identifiable by freetext (most likely a command)
  - optional command reference URL
