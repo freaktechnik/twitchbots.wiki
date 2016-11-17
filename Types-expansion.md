@@ -3,7 +3,7 @@ Provide more context on Twitch bot types.
 
 # Columns
  - Managed -> Software/Service
- - Custom username
+ - Custom username -> bool
  - Business model -> 0: free, 1: freemium, 2: premium
  - Points/Vanity bot -> bool
  - Moderation -> bool
