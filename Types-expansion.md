@@ -14,3 +14,4 @@ Provide more context on Twitch bot types.
  - identifiable by freetext (most likely a command)
  - optional command reference URL
  - Open source -> repo url?
+ - API Version
