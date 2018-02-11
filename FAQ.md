@@ -26,3 +26,6 @@ Very possible. This site is completely independent of any Twitch services, other
 
 ## I want to choose a Twitch bot for my channel
 I recommend https://www.reddit.com/r/Twitch/comments/4qcsfq/an_updated_twitch_bot_list/
+
+## How are the estimated active channels calculated?
+If a type can be in a single channel per instance, the known instances are counted, and if possible multiple instances on the same channel collapsed. Else the channels the bot is modded in are counted, and combined over all instances and then counted. If an instance is modded nowhere or has no channel set, it is counted as being active in one channel.
