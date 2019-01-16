@@ -16,12 +16,16 @@ That's because those bots don't allow for custom usernames or if they do would a
 You probably don't want to. And if you really think you want to, I suggest contacting us.
 
 ## Why is FennekFox not a bot?
-I contacte the developers of FennekFox and they confirmed to me, that they in fact directly log in to Twitch chat with that account and there is no actual bot software running on that account.
+I contacted the "developers" of FennekFox and they confirmed to me, that they in fact directly log in to Twitch chat with that account and there is no actual bot software running on that account.
 
 ## Some bot types have way more known users
 For some types the website can get a list of bots that are ran at a given time. Those are then added automatically. The types the website can do this for are ModBot and DeepBot as well as official PajBot instances.
 
-## My bot is listed on here but he got banned from whispering
+
+## I develop a bot type and it's missing so many users
+Currently there's no API for you to report bots to the website, however if you contact us, we'll happily add a crawler that checks an endpoint you provide for new bots of your type. The endpoint should include the bot user and the channel it's for. We can treat the URL and credentials for that endpoint confidential and load them from the DB during runtime. For an example see the ModBot crawler.
+
+## My bot is listed on here but got banned from whispering
 Very possible. This site is completely independent of any Twitch services, other than all listed bots being Twitch users.
 
 ## I want to choose a Twitch bot for my channel
